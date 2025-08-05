@@ -137,42 +137,4 @@ def ICS(Gamma_init_X, X, classTable, constraints, m, para, R_dict, left, right, 
         j += 1
     return left, right, j_bound
 
-#
-# #######################################################################################################################
-# # constructure the independent set for k groups_ fixed the real value needed5423
-# def ICS(Gamma_init_X, X, classTable, constraints, m, para, R_dict, left, right, j_bound, metric='euclidean'):
-#     # each points
-#     Gamma_x = tuple(X)  # currently point
-#     j = j_bound + 1
-#     right = max(right, np.linalg.norm(np.array(Gamma_x) - np.array(Gamma_init_X[classTable])))
-#
-#     while left < (para - 1) * (para ** j) <= right:
-#         R = round((para - 1) * (para ** j), 2)  # 保留两位小数
-#         if R not in R_dict:
-#             R_dict[R] = [[] for _ in range(m + 2)]
-#         Gamma_para = R_dict[R]
-#         if len(Gamma_para[classTable]) == 0:
-#             Gamma_para[classTable].append(tuple(Gamma_init_X[classTable]))
-#
-#         second_elements = [item for item in Gamma_para[classTable]]
-#         first_elements = [item for item in Gamma_para[1 - classTable]]
-#
-#         if min_metric([Gamma_x], second_elements, metric) > R * 2:
-#             if classTable == 0:
-#                 Gamma_para[classTable].append(Gamma_x)
-#             elif min_metric([Gamma_x], first_elements, metric) > R * 3:
-#                     Gamma_para[classTable].append(Gamma_x)
-#         if classTable == 1:
-#             for empty_ele in range(len(first_elements)):
-#                 while len(Gamma_para[m]) < len(first_elements):
-#                     Gamma_para[m].append(-1)
-#                     Gamma_para[m + 1].append(-1)
-#                 if Gamma_para[m][empty_ele] == -1 and min_metric([Gamma_x], [first_elements[empty_ele]],
-#                                                                  metric) <= R:
-#                     Gamma_para[m][empty_ele] = Gamma_x
-#                     Gamma_para[m + 1][empty_ele] = classTable
-#         if len(Gamma_para[0]) > constraints[0] + constraints[1] or len(Gamma_para[1]) > constraints[1]:
-#             left = R
-#             j_bound = j
-#         j += 1
-#     return left, right, j_bound
+
