@@ -19,9 +19,8 @@
 ### Running
    ```
    # input the file path to YoutFilePath in run_experiments.py
-   python3 run_experiments.py
-  
-```
+   python3 run_experiments.py  
+  ```
 
   #### output
   -  Measure the cost and runtime of the fair $k$-center clustering.
