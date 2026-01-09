@@ -1,4 +1,4 @@
-# 28424: Improved Streaming Algorithm for Fair k-Center Clustering
+# Improved Streaming Algorithm for Fair k-Center Clustering
 
   ## Settings
 
